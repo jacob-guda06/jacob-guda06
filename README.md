@@ -2,7 +2,8 @@
 
 I'm a computer science student. School takes most of my time right now, so
 this account is pretty quiet, but I'm slowly working on my
-[portfolio site](https://github.com/jacob-guda06/portfolio-site).
+[portfolio site](https://github.com/jacob-guda06/portfolio-site) as well as my
+[finance tracker](https://github.com/jacob-guda06/finance-tracker).
 
 Outside of coding I draw, listen to a lot of music, and play video games.
 
